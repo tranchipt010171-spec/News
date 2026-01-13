@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily News</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 16px 24px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background-color: #1e40af;
+      padding: 10px 24px;
+    }
+    nav a {
+      color: white;
+      margin-right: 16px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 24px;
+      padding: 24px;
+    }
+    .article {
+      background-color: white;
+      padding: 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 16px;
+    }
+    .article h2 {
+      margin-top: 0;
+    }
+    .article p {
+      line-height: 1.6;
+    }
+    .sidebar {
+      background-color: white;
+      padding: 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+    .sidebar h3 {
+      margin-top: 0;
+    }
+    footer {
+      background-color: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin-top: 24px;
+    }
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily News</h1>
+    <p>Your trusted source for the latest updates</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">World</a>
+    <a href="#">Technology</a>
+    <a href="#">Business</a>
+    <a href="#">Sports</a>
+  </nav>
+
+  <div class="container">
+    <main>
+      <div class="article">
+        <h2>Breaking News: Technology Advances in 2026</h2>
+        <p><em>January 13, 2026</em></p>
+        <p>
+          Technology continues to evolve rapidly in 2026, with artificial intelligence
+          and renewable energy leading the way. Experts predict major changes in how
+          people work, learn, and communicate.
+        </p>
+      </div>
+
+      <div class="article">
+        <h2>Global Economy Shows Signs of Recovery</h2>
+        <p><em>January 12, 2026</em></p>
+        <p>
+          After years of uncertainty, the global economy is showing positive signs.
+          Markets are stabilizing, and consumer confidence is slowly increasing.
+        </p>
+      </div>
+
+      <div class="article">
+        <h2>Sports Update: Major Tournament Highlights</h2>
+        <p><em>January 11, 2026</em></p>
+        <p>
+          Fans around the world enjoyed thrilling matches this week, with several
+          unexpected victories and record-breaking performances.
+        </p>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <h3>Latest Headlines</h3>
+      <ul>
+        <li>New Smartphone Models Released</li>
+        <li>Climate Change Summit 2026</li>
+        <li>Stock Markets Reach New Highs</li>
+        <li>Health: Tips for a Better Lifestyle</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p>© 2026 Daily News. All rights reserved.</p>
+  </footer>
+</body>
+</html>
